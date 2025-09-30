@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://ecocee.in/logo_black.png" alt="Ecocee Logo" width="180"/>
-
-### *BITS THAT BUILD THE FURTURE*
+<img src="https://ecocee.in/og-banner.jpg" alt="Ecocee Logo" width="1080"/>
 
 <p align="center">
   <strong>India | Kerala | MSME Registered | Open Source Contributor</strong>
