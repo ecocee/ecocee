@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Ecocee: software, embedded systems and AI" src="assets/banner-light.svg" width="100%">
+  <img alt="Ecocee - software, embedded systems and AI" src="assets/banner-light.svg" width="100%">
 </picture>
 
 **Software and embedded engineering company &nbsp;|&nbsp; Kerala, India &nbsp;|&nbsp; MSME registered**
