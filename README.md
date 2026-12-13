@@ -1,247 +1,188 @@
 <div align="center">
 
-<img src="https://ecocee.in/og-banner.jpg" alt="Ecocee Logo" width="1080"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Ecocee: software, embedded systems and AI" src="assets/banner-light.svg" width="100%">
+</picture>
 
-<p align="center">
-  <strong>India | Kerala | MSME Registered | Open Source Contributor</strong>
-</p>
+**Software and embedded engineering company &nbsp;|&nbsp; Kerala, India &nbsp;|&nbsp; MSME registered**
 
-[![Website](https://img.shields.io/badge/Website-ecocee.in-00FF00?style=flat-square&logo=googlechrome&logoColor=white&labelColor=000000)](https://ecocee.in)
-[![Email](https://img.shields.io/badge/Email-info@ecocee.in-00FF00?style=flat-square&logo=gmail&logoColor=white&labelColor=000000)](mailto:info@ecocee.in)
-[![Instagram](https://img.shields.io/badge/Instagram-@ecoee.official-00FF00?style=flat-square&logo=instagram&logoColor=white&labelColor=000000)](https://instagram.com/ecoee.official)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ecocee-00FF00?style=flat-square&logo=linkedin&logoColor=white&labelColor=000000)](https://linkedin.com/company/eccoee)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=80&section=header" width="100%"/>
+<a href="https://ecocee.in"><b>Website</b></a> &nbsp;·&nbsp;
+<a href="#what-we-do"><b>Services</b></a> &nbsp;·&nbsp;
+<a href="#engineering-focus"><b>Stack</b></a> &nbsp;·&nbsp;
+<a href="#open-source"><b>Open Source</b></a> &nbsp;·&nbsp;
+<a href="mailto:info@ecocee.in"><b>Contact</b></a>
 
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img alt="" src="assets/divider-light.svg" width="100%" height="24">
+</picture>
 
-## About Ecocee
+## About
 
-**Ecocee** is an innovative Indian startup and registered MSME based in Kerala, specializing in **Embedded Systems**, **IoT Solutions**, and **AI-driven Technologies**. We transform cutting-edge ideas into production-ready solutions, serving startups, enterprises, and leading institutions across India.
+Ecocee designs, builds and ships software and embedded systems. We work as a **service and production company**: we take a product from requirements to a deployed, documented and maintained system for startups, enterprises and educational institutions.
 
-As a company committed to innovation and collaboration, we actively contribute to the **open-source community** and welcome developers, engineers, and innovators to join our projects.
+Alongside client work, we build developer tooling and embedded projects in the open and welcome contributors.
 
-### Core Competencies
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
+  <img alt="Ecocee delivery process: scope, architect, build, deploy, maintain" src="assets/terminal-light.svg" width="720">
+</picture>
+
+</div>
+
+## What We Do
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-**<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/embeddedc/embeddedc-original.svg" width="20"/> Embedded Systems**
-
-Custom embedded solutions with optimized hardware-software integration. From proof-of-concept to production deployment.
-
-</td>
-<td width="33%" valign="top">
-
-**<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="20"/> IoT & Cloud Integration**
-
-End-to-end IoT solutions with secure device connectivity, real-time data processing, and scalable cloud infrastructure.
+### Software Engineering
+Web platforms, backend services, APIs, internal business tools and developer tooling, built for maintainability.
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-**<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="20"/> AI & Machine Learning**
-
-Intelligent automation, predictive analytics, and edge AI implementations for next-generation smart systems.
+### Embedded Systems and Firmware
+Microcontroller firmware, drivers, RTOS-based systems and hardware bring-up, from prototype to production.
 
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-**<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="20"/> Full-Stack Development**
-
-Modern web and mobile applications built with scalable architectures and industry best practices.
-
-</td>
-<td width="33%" valign="top">
-
-**<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="20"/> Firmware Engineering**
-
-Low-level programming, RTOS implementation, and optimized firmware for embedded devices.
+### IoT and Connectivity
+Device-to-cloud pipelines, telemetry, remote management and over-the-air updates.
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-**<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" width="20"/> Custom Solutions**
+### AI Integration
+LLM-powered features, automation and edge inference integrated into real products.
 
-Tailored technology solutions designed to solve unique business challenges with precision and innovation.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Prototyping and MVPs
+Fast, scoped builds to validate a product before full-scale development.
+
+</td>
+<td width="50%" valign="top">
+
+### Consulting
+Architecture review, technical due diligence and engineering guidance.
 
 </td>
 </tr>
 </table>
 
----
+## Engineering Focus
 
-## Why Partner with Ecocee?
-
-```
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃                                                                   ┃
-┃  ✓  End-to-end product development lifecycle                     ┃
-┃  ✓  Rapid prototyping and MVP delivery                           ┃
-┃  ✓  Expert consulting and technical guidance                     ┃
-┃  ✓  Open-source collaboration and community-driven innovation    ┃
-┃  ✓  Agile methodology with transparent communication             ┃
-┃  ✓  Cost-effective solutions without compromising quality        ┃
-┃  ✓  Trusted by leading institutions and enterprises in India     ┃
-┃                                                                   ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-```
-
----
-
-## Technology Stack
+Our current engineering effort is concentrated on a small set of languages used in production.
 
 <div align="center">
 
-### Languages & Frameworks
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black&labelColor=000000)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=000000)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=000000)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=000000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=000000)
-
-### Embedded & IoT
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white&labelColor=000000)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white&labelColor=000000)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white&labelColor=000000)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=eclipsemosquitto&logoColor=white&labelColor=000000)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white&labelColor=000000)
-
-### AI & Data Science
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=000000)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=000000)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white&labelColor=000000)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white&labelColor=000000)
-
-### Web & Mobile
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=000000)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=000000)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=00FF00)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=000000)
-
-### DevOps & Cloud
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=000000)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white&labelColor=000000)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=000000)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=000000)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black&labelColor=000000)
+<table>
+<tr>
+<td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="48" height="48" alt="Go"><br><b>Go</b><br><sub>CLI tools, services</sub></td>
+<td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript"><br><b>TypeScript</b><br><sub>Web apps, APIs</sub></td>
+<td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="48" height="48" alt="C"><br><b>C</b><br><sub>Embedded firmware</sub></td>
+<td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++"><br><b>C++</b><br><sub>Drivers, performance</sub></td>
+<td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python"><br><b>Python</b><br><sub>ML, data, automation</sub></td>
+</tr>
+</table>
 
 </div>
 
----
+### Technology Stack
 
-## Development Workflow
+| Layer | Technologies |
+|---|---|
+| **Languages** | Go, TypeScript, C, C++, Python |
+| **Web** | React, Next.js, Node.js, Tailwind CSS |
+| **Backend and data** | REST and gRPC services, PostgreSQL, Redis, Prisma |
+| **Embedded** | ESP32, STM32, ATtiny, Arduino, FreeRTOS |
+| **Connectivity** | MQTT, BLE, Wi-Fi, OTA update pipelines |
+| **AI and ML** | PyTorch, TensorFlow, OpenCV, LLM APIs, edge inference |
+| **Infrastructure** | Docker, Linux, Git, CI/CD, cloud deployment |
 
-<div align="center">
+## How We Deliver
 
 ```mermaid
-graph LR
-    A[<img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bulb/bulb-original.svg' width='20'/> Ideation] --> B[Research & Analysis]
-    B --> C[Architecture Design]
-    C --> D[Development]
-    D --> E[Testing & QA]
-    E --> F[Deployment]
-    F --> G[Maintenance & Support]
-    
-    style A fill:#000,stroke:#0f0,stroke-width:2px,color:#0f0
-    style B fill:#000,stroke:#0f0,stroke-width:2px,color:#0f0
-    style C fill:#000,stroke:#0f0,stroke-width:2px,color:#0f0
-    style D fill:#000,stroke:#0f0,stroke-width:2px,color:#0f0
-    style E fill:#000,stroke:#0f0,stroke-width:2px,color:#0f0
-    style F fill:#000,stroke:#0f0,stroke-width:2px,color:#0f0
-    style G fill:#000,stroke:#0f0,stroke-width:2px,color:#0f0
+flowchart LR
+    A[Discovery] --> B[Architecture]
+    B --> C[Development]
+    C --> D[Testing and QA]
+    D --> E[Deployment]
+    E --> F[Maintenance]
+    F -.feedback.-> C
 ```
-
-</div>
-
----
-
-## Open Source Initiatives
-
-**We believe in the power of collaboration.** Ecocee actively contributes to and maintains open-source projects in the embedded systems and IoT space. We welcome developers, students, and enthusiasts to:
 
 <table>
 <tr>
-<td width="50%">
+<td width="33%" valign="top">
 
-**<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="20"/> Contribute to Our Projects**
-
-Browse our repositories, submit pull requests, and help us build better solutions for the community.
+**Scoped engagements**<br>
+Defined milestones, deliverables and timelines agreed up front.
 
 </td>
-<td width="50%">
+<td width="33%" valign="top">
 
-**<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" width="20"/> Join Our Community**
+**Engineering discipline**<br>
+Version control, code review and automated CI on every project.
 
-Connect with fellow developers, share knowledge, and collaborate on innovative projects.
+</td>
+<td width="33%" valign="top">
+
+**Handover and support**<br>
+Documentation, knowledge transfer and ongoing maintenance after release.
 
 </td>
 </tr>
 </table>
 
-**Everyone is welcome to contribute!** Whether you're a beginner or an expert, there's a place for you in our open-source ecosystem.
+## Open Source
 
----
+We build and maintain open-source projects in developer tooling and embedded systems. Browse the pinned repositories above or the [full list](https://github.com/orgs/ecocee/repositories).
 
-## Company Information
+<!-- Replace this table with your real public repositories -->
+| Repository | Description | Language |
+|---|---|---|
+| [`repo-name`](https://github.com/ecocee/repo-name) | One-line description of the project | Go |
+| [`repo-name`](https://github.com/ecocee/repo-name) | One-line description of the project | C |
+| [`repo-name`](https://github.com/ecocee/repo-name) | One-line description of the project | TypeScript |
 
-<div align="center">
+### Contributing
 
-| | **Details** |
-|:---|:---|
-| **<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/india/india-original.svg" width="16"/> Location** | Kerala, India |
-| **<img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="16"/> Entity Type** | Registered MSME, Indian Startup |
-| **<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/atom/atom-original.svg" width="16"/> Focus Areas** | Embedded Systems, IoT, AI/ML |
-| **<img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" width="16"/> Clientele** | Startups, Enterprises, Educational Institutions |
-| **<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="16"/> Open Source** | Active Contributor & Maintainer |
-| **<img src="https://cdn-icons-png.flaticon.com/512/3059/3059502.png" width="16"/> Approach** | Agile, Customer-Centric, Innovation-Driven |
+1. Open an issue to discuss a bug or proposal.
+2. Fork the repository and create a feature branch.
+3. Submit a pull request with a clear description and tests where applicable.
 
-</div>
+Each repository documents its own build steps and contribution guidelines.
 
----
-
-## Get in Touch
+## Work With Us
 
 <div align="center">
 
-**Have an innovative idea? Let's transform it into reality together.**
+**Have a product to build, a device to ship or a system to improve?**
 
-We provide expert consulting, rapid prototyping, and full-scale product development services.
+<a href="mailto:info@ecocee.in"><b>info@ecocee.in</b></a> &nbsp;·&nbsp; <a href="https://ecocee.in"><b>ecocee.in</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/company/eccoee"><b>LinkedIn</b></a>
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img alt="" src="assets/divider-light.svg" width="100%" height="24">
+</picture>
 
-[![Website](https://img.shields.io/badge/Visit_Website-ecocee.in-00FF00?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=000000)](https://ecocee.in)
-[![Email](https://img.shields.io/badge/Email-info@ecocee.in-00FF00?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:info@ecocee.in)
-
-[![Instagram](https://img.shields.io/badge/Instagram-@ecoee.official-00FF00?style=for-the-badge&logo=instagram&logoColor=white&labelColor=000000)](https://instagram.com/ecoee.official)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ecocee-00FF00?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000)](https://linkedin.com/company/eccoee)
-
-<br/>
-
-```
-╔════════════════════════════════════════════════════════════════╗
-║                                                                ║
-║       From Concept to Creation - Innovation Made Real         ║
-║                                                                ║
-╚════════════════════════════════════════════════════════════════╝
-```
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=100&section=footer" width="100%"/>
-
-**🌿 Ecocee** • Empowering Innovation • Building Tomorrow's Technology
-
-*Star our repositories if you find them useful!*
+<sub>Ecocee · Ernakulam, Kerala, India</sub>
 
 </div>
