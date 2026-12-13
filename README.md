@@ -3,15 +3,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Ecocee - software, embedded systems and AI" src="assets/banner-light.svg" width="100%">
+  <img alt="Ecocee - embedded systems, AI and the Kode language" src="assets/banner-light.svg" width="100%">
 </picture>
 
-**Software and embedded engineering company &nbsp;|&nbsp; Kerala, India &nbsp;|&nbsp; MSME registered**
+**Deep tech startup from Kerala, India. Hardware, AI and our own language.**
 
 <a href="https://ecocee.in"><b>Website</b></a> &nbsp;·&nbsp;
-<a href="#what-we-do"><b>Services</b></a> &nbsp;·&nbsp;
-<a href="#engineering-focus"><b>Stack</b></a> &nbsp;·&nbsp;
-<a href="#open-source"><b>Open Source</b></a> &nbsp;·&nbsp;
+<a href="#kode"><b>Kode</b></a> &nbsp;·&nbsp;
+<a href="#idea-to-market"><b>Idea to market</b></a> &nbsp;·&nbsp;
+<a href="#open-source"><b>Open source</b></a> &nbsp;·&nbsp;
 <a href="mailto:info@ecocee.in"><b>Contact</b></a>
 
 </div>
@@ -22,160 +22,121 @@
   <img alt="" src="assets/divider-light.svg" width="100%" height="24">
 </picture>
 
-## About
+## TL;DR
 
-Ecocee designs, builds and ships software and embedded systems. We work as a **service and production company**: we take a product from requirements to a deployed, documented and maintained system for startups, enterprises and educational institutions.
+```yaml
+company:   Ecocee (MSME registered, Kerala, India)
+focus:     embedded systems, hardware, AI
+language:  Kode, our own programming language (in development)
+team:      small, hands-on, ships fast
+offer:     research -> prototype -> production -> go-to-market, one team
+open:      we build in the open and support the community
+```
 
-Alongside client work, we build developer tooling and embedded projects in the open and welcome contributors.
+## What we build
+
+| | |
+|---|---|
+| **Embedded and hardware** | Firmware, drivers, RTOS systems, custom boards, sensors and connected devices. Prototype to production. |
+| **AI development** | Models, edge inference, LLM-powered products and AI that runs on real devices. |
+| **Kode** | A programming language we are building for fast, simple, low-footprint programs. |
+
+We are a small team that takes on a lot. If you have a product idea, we can take it all the way.
+
+## Kode
+
+> Our own language. Early development, and we build it in public.
+
+```text
+repo     github.com/ecocee/Kode
+status   early development, design still moving
+compile  ahead-of-time to native code (LLVM backend)
+written  Rust
+```
+
+**Goals**
+
+- Simple, readable syntax, easy for people and AI coding agents to write
+- Native compiled output with a small CPU and RAM footprint
+- Run more programs on the same small machine, so cloud bills drop
+- A fast edit, build, run loop
+
+Not production-ready yet. Issues, ideas and syntax feedback are welcome: [github.com/ecocee/Kode](https://github.com/ecocee/Kode)
+
+## Idea to market
+
+When a customer comes to us, they get the whole pipeline instead of a single deliverable.
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
-  <img alt="Ecocee delivery process: scope, architect, build, deploy, maintain" src="assets/terminal-light.svg" width="720">
+  <img alt="Ecocee idea to market" src="assets/terminal-light.svg" width="720">
 </picture>
 
 </div>
 
-## What We Do
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Software Engineering
-Web platforms, backend services, APIs, internal business tools and developer tooling, built for maintainability.
-
-</td>
-<td width="50%" valign="top">
-
-### Embedded Systems and Firmware
-Microcontroller firmware, drivers, RTOS-based systems and hardware bring-up, from prototype to production.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### IoT and Connectivity
-Device-to-cloud pipelines, telemetry, remote management and over-the-air updates.
-
-</td>
-<td width="50%" valign="top">
-
-### AI Integration
-LLM-powered features, automation and edge inference integrated into real products.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Prototyping and MVPs
-Fast, scoped builds to validate a product before full-scale development.
-
-</td>
-<td width="50%" valign="top">
-
-### Consulting
-Architecture review, technical due diligence and engineering guidance.
-
-</td>
-</tr>
-</table>
-
-## Engineering Focus
-
-Our current engineering effort is concentrated on a small set of languages used in production.
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="48" height="48" alt="Go"><br><b>Go</b><br><sub>CLI tools, services</sub></td>
-<td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript"><br><b>TypeScript</b><br><sub>Web apps, APIs</sub></td>
-<td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="48" height="48" alt="C"><br><b>C</b><br><sub>Embedded firmware</sub></td>
-<td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++"><br><b>C++</b><br><sub>Drivers, performance</sub></td>
-<td align="center" width="140"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python"><br><b>Python</b><br><sub>ML, data, automation</sub></td>
-</tr>
-</table>
-
-</div>
-
-### Technology Stack
-
-| Layer | Technologies |
-|---|---|
-| **Languages** | Go, TypeScript, C, C++, Python |
-| **Web** | React, Next.js, Node.js, Tailwind CSS |
-| **Backend and data** | REST and gRPC services, PostgreSQL, Redis, Prisma |
-| **Embedded** | ESP32, STM32, ATtiny, Arduino, FreeRTOS |
-| **Connectivity** | MQTT, BLE, Wi-Fi, OTA update pipelines |
-| **AI and ML** | PyTorch, TensorFlow, OpenCV, LLM APIs, edge inference |
-| **Infrastructure** | Docker, Linux, Git, CI/CD, cloud deployment |
-
-## How We Deliver
-
 ```mermaid
 flowchart LR
-    A[Discovery] --> B[Architecture]
-    B --> C[Development]
-    C --> D[Testing and QA]
-    D --> E[Deployment]
-    E --> F[Maintenance]
+    A[Research] --> B[Market fit]
+    B --> C[Prototype]
+    C --> D[Build]
+    D --> E[Launch]
+    E --> F[Support]
     F -.feedback.-> C
 ```
 
-<table>
-<tr>
-<td width="33%" valign="top">
+| Stage | What you get |
+|---|---|
+| **Research** | Technical feasibility, component and tech selection, competitor scan |
+| **Market fit** | Target users, positioning and market value, so we build what sells |
+| **Prototype** | Working hardware and firmware or AI proof of concept, fast |
+| **Build** | Production firmware, models, backend and tooling |
+| **Launch** | Go-to-market support, documentation and demos |
+| **Support** | Updates, maintenance and iteration after release |
 
-**Scoped engagements**<br>
-Defined milestones, deliverables and timelines agreed up front.
+## Stack
 
-</td>
-<td width="33%" valign="top">
+| Layer | What we use |
+|---|---|
+| **Languages** | Kode, Rust, C, C++, Python, Go, TypeScript |
+| **Embedded** | ESP32, STM32, ATtiny, Arduino, FreeRTOS |
+| **Connectivity** | MQTT, BLE, Wi-Fi, OTA updates |
+| **AI and ML** | PyTorch, TensorFlow, OpenCV, LLM APIs, edge inference |
+| **Compiler tooling** | LLVM |
+| **Infra** | Linux, Docker, Git, CI/CD |
 
-**Engineering discipline**<br>
-Version control, code review and automated CI on every project.
+## Open source
 
-</td>
-<td width="33%" valign="top">
+We support the open-source community. We publish our tools, learn from others and take contributions.
 
-**Handover and support**<br>
-Documentation, knowledge transfer and ongoing maintenance after release.
-
-</td>
-</tr>
-</table>
-
-## Open Source
-
-We build and maintain open-source projects in developer tooling and embedded systems. Browse the pinned repositories above or the [full list](https://github.com/orgs/ecocee/repositories).
-
-<!-- Replace this table with your real public repositories -->
-| Repository | Description | Language |
+<!-- Replace placeholders with your real public repositories -->
+| Repo | What it is | Lang |
 |---|---|---|
-| [`repo-name`](https://github.com/ecocee/repo-name) | One-line description of the project | Go |
-| [`repo-name`](https://github.com/ecocee/repo-name) | One-line description of the project | C |
-| [`repo-name`](https://github.com/ecocee/repo-name) | One-line description of the project | TypeScript |
+| [`Kode`](https://github.com/ecocee/Kode) | Our programming language and compiler | Rust |
+| [`repo-name`](https://github.com/ecocee/repo-name) | One-line description | C |
+| [`repo-name`](https://github.com/ecocee/repo-name) | One-line description | Python |
 
-### Contributing
+**Contribute**
 
-1. Open an issue to discuss a bug or proposal.
-2. Fork the repository and create a feature branch.
-3. Submit a pull request with a clear description and tests where applicable.
+```bash
+git clone https://github.com/ecocee/<repo>
+cd <repo>
+git checkout -b my-change
+# hack, test, commit
+git push origin my-change   # then open a pull request
+```
 
-Each repository documents its own build steps and contribution guidelines.
+Bugs, ideas and questions: open an issue. Every repo has its own build notes.
 
-## Work With Us
+## Work with us
+
+Tell us what you are building, what stage you are at and when you need it.
 
 <div align="center">
 
-**Have a product to build, a device to ship or a system to improve?**
-
-<a href="mailto:info@ecocee.in"><b>info@ecocee.in</b></a> &nbsp;·&nbsp; <a href="https://ecocee.in"><b>ecocee.in</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/company/eccoee"><b>LinkedIn</b></a>
+**[info@ecocee.in](mailto:info@ecocee.in)** &nbsp;·&nbsp; **[ecocee.in](https://ecocee.in)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/company/eccoee)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
@@ -183,6 +144,6 @@ Each repository documents its own build steps and contribution guidelines.
   <img alt="" src="assets/divider-light.svg" width="100%" height="24">
 </picture>
 
-<sub>Ecocee · Ernakulam, Kerala, India</sub>
+<sub>Ecocee · Ernakulam, Kerala, India · Small team, big output</sub>
 
 </div>
